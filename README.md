@@ -15,12 +15,12 @@
 ### 👨‍💻 About Me
 
 - 🎓 Apprentice software developer, working with **C#**, **WPF** and **ASP.NET**
-- ⚛️ I work with **React**, **Vite**, **Node.js** and **C#**
+- ⚛️ I work with **React**, **Vite** and **Node.js**
 - 🎨 I use **Figma** a lot and have strong design skills
 - 🏠 I build projects at home and test myself in different areas and languages
 - 🔍 I enjoy seeing how products are created and testing other people's work
 - 🚀 My project: [**Lumors.de**](https://lumors.de/)
-- 📚 Currently learning **C#** and **React Native**
+- 📚 Currently learning **TypeScript**
 
 ---
 
@@ -32,6 +32,8 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="45" alt="css3" />
   <img width="14" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="45" alt="javascript" />
+  <img width="14" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="45" alt="typescript" />
   <img width="14" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="45" alt="csharp" />
   <img width="14" />
